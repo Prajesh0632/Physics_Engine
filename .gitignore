@@ -1,0 +1,17 @@
+# Build output
+main.exe
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+
+# Editor / tooling
+.cph/
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
