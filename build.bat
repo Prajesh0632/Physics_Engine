@@ -1,26 +1,30 @@
 @echo off
 REM OpenGL Project Build Script
 
-REM Directories
-set GLFW_DIR=D:/OPENGL-Projects/glfw-3.4.bin.WIN64
-set GLAD_DIR=D:/OPENGL-Projects/glad/glad
+REM Dependency directories.
+REM Override any of these by setting the environment variable before running,
+REM e.g.  set GLFW_DIR=C:/libs/glfw  &  build.bat
+if not defined GLFW_DIR set GLFW_DIR=D:/OPENGL-Projects/glfw-3.4.bin.WIN64
+if not defined GLAD_DIR set GLAD_DIR=D:/OPENGL-Projects/glad/glad
 REM GLM include directory
-set GLM_DIR=D:/OPENGL-Projects/glm/glm
+if not defined GLM_DIR set GLM_DIR=D:/OPENGL-Projects/glm/glm
 
-set FREETYPE_DIR=D:/OPENGL-Projects/freetype-2.14.2/freetype-2.14.2
+if not defined FREETYPE_DIR set FREETYPE_DIR=D:/OPENGL-Projects/freetype-2.14.2/freetype-2.14.2
 set FREETYPE_INCLUDE=%FREETYPE_DIR%/include
 set FREETYPE_LIB=%FREETYPE_DIR%/objs/.libs
 
-set CAMERA=D:/OPENGL-Projects/Physics_Engine/camera
-set PHYSICS=D:/OPENGL-Projects/Physics_Engine/Physics
-set RESOURCES=D:/OPENGL-Projects/Physics_Engine/resources
-set SHADERS=D:/OPENGL-Projects/Physics_Engine/shaders
-set TRANSFORMATIONS=D:/OPENGL-Projects/Physics_Engine/transformations
-set UI=D:/OPENGL-Projects/Physics_Engine/ui
-set UTILS=D:/OPENGL-Projects/Physics_Engine/utils
-set WORLD=D:/OPENGL-Projects/Physics_Engine/world
-set TEXT=D:/OPENGL-Projects/Physics_Engine/text
-set ENGINE=D:/OPENGL-Projects/Physics_Engine/engine
+REM Project source dirs, resolved relative to this script's location.
+set ROOT=%~dp0
+set CAMERA=%ROOT%camera
+set PHYSICS=%ROOT%Physics
+set RESOURCES=%ROOT%resources
+set SHADERS=%ROOT%shaders
+set TRANSFORMATIONS=%ROOT%transformations
+set UI=%ROOT%ui
+set UTILS=%ROOT%utils
+set WORLD=%ROOT%world
+set TEXT=%ROOT%text
+set ENGINE=%ROOT%engine
 
 REM Camera subdirectories
 set INPUTS=%CAMERA%/inputs
