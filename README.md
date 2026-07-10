@@ -127,5 +127,4 @@ runtime (they are included in this repository).
 
 ## License
 
-No license has been specified yet. Add a `LICENSE` file if you intend others to
-reuse this code.
+Released under the [MIT License](LICENSE).
