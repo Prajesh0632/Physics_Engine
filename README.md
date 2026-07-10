@@ -5,8 +5,6 @@ OpenGL 3.3. Spawn shapes (spheres, cuboids, rectangles), watch them fall, collid
 and settle under a custom rigidbody simulation, and drive the whole scene through
 an in-app UI with a free-look camera and GPU text rendering.
 
-<!-- Add a screenshot or GIF here once you have one:
-![screenshot](docs/screenshot.png) -->
 
 ## Features
 
